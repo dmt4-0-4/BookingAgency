@@ -1,0 +1,4 @@
+[
+    {"id":1,"tourId":1,"name":"Alice","text":"Awesome tour","date":"2025-11-20"},
+    {"id":2,"tourId":2,"name":"Bob","text":"Great guides","date":"2025-11-21"}
+]

@@ -1,0 +1,19 @@
+@include respond(mobile) {
+  .main-layout {
+    flex-direction:column;
+  }
+  .sidebar {
+    display:none;
+  }
+  .tours-grid {
+    grid-template-columns: 1fr;
+  }
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+  .header__nav {
+    flex-direction:column;
+    gap:10px;
+    align-items:flex-start;
+  }
+}

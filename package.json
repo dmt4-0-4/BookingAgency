@@ -1,7 +1,32 @@
 {
+  "name": "travel-agency",
+  "version": "1.0.0",
+  "description": "Travel agency web app",
+  "type": "module",
   "scripts": {
     "postinstall": "cd ./test && npm i || true",
-    "test": "cd ./test && npm run test",
-    "build": "echo \"Dummy build script for Autocode\""
+    "test": "jest",
+    "build": "echo \"Dummy build script for Autocode\"",
+    "compile": "sass src/styles/style.scss src/dist/style.css",
+    "watch:sass": "sass --watch src/styles/style.scss src/dist/style.css",
+    "lint:js": "eslint .",
+    "lint:scss": "stylelint '**/*.scss'",
+    "lint": "npm run lint:js && npm run lint:scss"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/eslint-parser": "^7.23.1",
+    "@babel/preset-env": "^7.28.5",
+    "@eslint/js": "^9.39.2",
+    "babel-jest": "^30.2.0",
+    "eslint": "^9.39.2",
+    "globals": "^16.5.0",
+    "jest": "^30.2.0",
+    "jest-environment-jsdom": "^30.2.0",
+    "sass": "^1.94.2",
+    "stylelint": "^16.26.1",
+    "stylelint-config-standard": "^39.0.1",
+    "stylelint-config-standard-scss": "^16.0.0",
+    "stylelint-scss": "^6.13.0"
   }
 }

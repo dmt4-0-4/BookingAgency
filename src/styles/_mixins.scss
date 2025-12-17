@@ -1,0 +1,5 @@
+@mixin respond($bp) {
+  @if $bp == mobile {
+    @media (max-width: 768px) { @content; }
+  }
+}

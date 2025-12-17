@@ -1,0 +1,71 @@
+.modal {
+  display: none;
+
+  &.modal--open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+  }
+
+  &__backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 10, 20, 0.4);
+  }
+
+  &__dialog {
+    position: relative;
+    width: 520px;
+    max-width: 96%;
+    margin: 60px auto;
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 20px 60px rgba(10, 20, 40, 0.3);
+  }
+
+  &__close {
+    position: absolute;
+    right: 10px;
+    top: 8px;
+    background: transparent;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #555;
+  }
+}
+
+.auth-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+
+  &__tab {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    background: transparent;
+  }
+
+  &__tab--active {
+    background: #007bff;
+    color: white;
+  }
+}
+
+.auth-panel {
+  display: none;
+
+  &.auth-panel--active {
+    display: block;
+  }
+}
+
+.auth-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
