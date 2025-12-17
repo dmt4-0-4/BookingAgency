@@ -4,69 +4,66 @@ import { API } from '../src/js/api.js';
 jest.mock('../src/js/api.js');
 
 describe('Comments module', () => {
-  beforeEach(() => {
-    document.body.innerHTML = `
-      <div id="comment-list-modal"></div>
-      <form id="comment-form-modal">
-        <input id="comment-name-modal" />
-        <input id="comment-text-modal" />
-      </form>
-    `;
-    jest.clearAllMocks();
-  });
-
-  test('render fills comments for specific tour', async () => {
-    API.get.mockResolvedValue({
-      1: [{ name: 'Alice', text: 'Hello' }],
-      2: [{ name: 'Bob', text: 'Hi' }]
+    beforeEach(() => {
+        document.body.innerHTML = `
+            <div id="comment-list-modal"></div>
+            <form id="comment-form-modal">
+                <input id="comment-name-modal" />
+                <input id="comment-text-modal" />
+            </form>
+        `;
+        jest.clearAllMocks();
     });
 
-    await Comments.render(1);
-    const container = document.getElementById('comment-list-modal');
-    expect(container.innerHTML).toContain('<strong>Alice</strong>: Hello');
+    test('render fills comments for specific tour', async () => {
+        API.get.mockResolvedValue({1: [{ name: 'Alice', text: 'Hello' }],2: [{ name: 'Bob', text: 'Hi' }]});
 
-    await Comments.render(2);
-    expect(container.innerHTML).toContain('<strong>Bob</strong>: Hi');
+        await Comments.render(1);
+        const container = document.getElementById('comment-list-modal');
+        expect(container.innerHTML).toContain('<strong>Alice</strong>: Hello');
 
-    await Comments.render(999);
-    expect(container.innerHTML).toBe('');
-  });
+        await Comments.render(2);
+        expect(container.innerHTML).toContain('<strong>Bob</strong>: Hi');
 
-  test('bind appends comment on form submit', () => {
-    const form = document.getElementById('comment-form-modal');
-    const nameInput = document.getElementById('comment-name-modal');
-    const textInput = document.getElementById('comment-text-modal');
-    const container = document.getElementById('comment-list-modal');
+        await Comments.render(999);
+        expect(container.innerHTML).toBe('');
+    });
 
-    Comments.bind();
+    test('bind appends comment on form submit', () => {
+        const form = document.getElementById('comment-form-modal');
+        const nameInput = document.getElementById('comment-name-modal');
+        const textInput = document.getElementById('comment-text-modal');
+        const container = document.getElementById('comment-list-modal');
 
-    nameInput.value = 'Charlie';
-    textInput.value = 'Test comment';
+        Comments.bind();
 
-    const event = new Event('submit', { bubbles: true, cancelable: true });
-    form.dispatchEvent(event);
+        nameInput.value = 'Charlie';
+        textInput.value = 'Test comment';
 
-    expect(container.innerHTML).toContain('<strong>Charlie</strong>: Test comment');
-    expect(nameInput.value).toBe('');
-    expect(textInput.value).toBe('');
-  });
+        const event = new Event('submit', { bubbles: true, cancelable: true });
+        form.dispatchEvent(event);
 
-  test('bind does nothing if name or text is empty', () => {
-    const form = document.getElementById('comment-form-modal');
-    const nameInput = document.getElementById('comment-name-modal');
-    const textInput = document.getElementById('comment-text-modal');
-    const container = document.getElementById('comment-list-modal');
+        expect(container.innerHTML).toContain('<strong>Charlie</strong>: Test comment');
+        expect(nameInput.value).toBe('');
+        expect(textInput.value).toBe('');
+    });
 
-    Comments.bind();
+    test('bind does nothing if name or text is empty', () => {
+        const form = document.getElementById('comment-form-modal');
+        const nameInput = document.getElementById('comment-name-modal');
+        const textInput = document.getElementById('comment-text-modal');
+        const container = document.getElementById('comment-list-modal');
 
-    nameInput.value = '';
-    textInput.value = 'Text';
-    form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
-    expect(container.innerHTML).toBe('');
+        Comments.bind();
 
-    nameInput.value = 'Name';
-    textInput.value = '';
-    form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
-    expect(container.innerHTML).toBe('');
-  });
+        nameInput.value = '';
+        textInput.value = 'Text';
+        form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+        expect(container.innerHTML).toBe('');
+
+        nameInput.value = 'Name';
+        textInput.value = '';
+        form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+        expect(container.innerHTML).toBe('');
+    });
 });

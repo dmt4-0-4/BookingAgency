@@ -15,29 +15,29 @@ const localStorageMock = (() => {
 global.localStorage = localStorageMock;
 
 document.body.innerHTML = `
-  <button id="btn-open-auth"></button>
-  <div id="auth-modal">
-    <div class="modal__backdrop"></div>
-  </div>
-  <button id="auth-close"></button>
-  <div class="auth-tabs__tab" data-tab="login"></div>
-  <div class="auth-tabs__tab" data-tab="register"></div>
-  <div class="auth-panel" data-panel="login">
-    <input id="login-email" />
-    <input id="login-password" />
-  </div>
-  <div class="auth-panel" data-panel="register">
-    <input id="reg-firstname" />
-    <input id="reg-email" />
-    <input id="reg-pass" />
-    <input id="reg-pass2" />
-  </div>
-  <form id="login-form"></form>
-  <form id="register-form"></form>
-  <div id="user-info">
-    <span id="user-name"></span>
-    <button id="btn-logout"></button>
-  </div>
+    <button id="btn-open-auth"></button>
+    <div id="auth-modal">
+        <div class="modal__backdrop"></div>
+    </div>
+    <button id="auth-close"></button>
+    <div class="auth-tabs__tab" data-tab="login"></div>
+    <div class="auth-tabs__tab" data-tab="register"></div>
+    <div class="auth-panel" data-panel="login">
+        <input id="login-email" />
+        <input id="login-password" />
+    </div>
+    <div class="auth-panel" data-panel="register">
+        <input id="reg-firstname" />
+        <input id="reg-email" />
+        <input id="reg-pass" />
+        <input id="reg-pass2" />
+    </div>
+    <form id="login-form"></form>
+    <form id="register-form"></form>
+    <div id="user-info">
+        <span id="user-name"></span>
+        <button id="btn-logout"></button>
+    </div>
 `;
 
 describe('auth.js', () => {

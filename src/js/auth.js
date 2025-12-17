@@ -4,13 +4,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const openBtn = document.getElementById('btn-open-auth');
   const modal = document.getElementById('auth-modal');
   const closeBtn = document.getElementById('auth-close');
-
   const tabs = document.querySelectorAll('.auth-tabs__tab');
   const panels = document.querySelectorAll('.auth-panel');
-
   const loginForm = document.getElementById('login-form');
   const registerForm = document.getElementById('register-form');
-
   const userInfo = document.getElementById('user-info');
   const userName = document.getElementById('user-name');
   const logoutBtn = document.getElementById('btn-logout');
