@@ -1,3 +1,5 @@
+@use 'mixins' as *;
+
 @include respond(mobile) {
   .main-layout {
     flex-direction:column;
