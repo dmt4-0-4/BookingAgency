@@ -7,123 +7,19 @@
     <link rel="stylesheet" href="./dist/style.css" />
 </head>
 <body>
-    <header class="header" role="banner">
-        <div class="container header__nav">
-            <div class="logo">
-                <h1 class="logo__title">TravelCo</h1>
-            </div>
-      
-            <nav class="main-nav">
-                <ul class="menu">
-                    <li class="menu__item"><a href="index.html">Home</a></li>
-                    <li class="menu__item menu__item--has-submenu"><a href="tours.html">Tours</a></li>
-                    <li class="menu__item"><a href="gallery.html">Gallery</a></li>
-                    <li class="menu__item"><a href="contacts.html">Contacts</a></li>
-                </ul>
-            </nav>
-      
-            <div class="user-area">
-                <button id="btn-open-auth" class="btn btn--ghost">Login / Register</button>
-                <div id="user-info" class="user-info" hidden>
-                    <span id="user-name" class="user-info__name"></span>
-                    <button id="btn-logout" class="btn btn--ghost">Logout</button>
-                </div>
-            </div>
-        </div>
-    </header>
+    <header id="header" class="header" role="banner"></header>
 
     <section id="gallery" class="gallery-section card">
         <h3 class="section-title">Gallery</h3>
         <div id="gallery-grid" class="gallery"></div>
     </section>
 
-    <footer class="footer" role="contentinfo">
-        <div class="container footer__inner">
-            <div class="footer__brand">
-                <h2 class="footer__title">TravelCo</h2>
-                <p class="footer__slogan">Discover the world with us</p>
-            </div>
-        
-            <nav class="footer__nav">
-                <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="tours.html">Tours</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="contacts.html">Contacts</a></li>
-                </ul>
-            </nav>
-        
-            <div class="footer__contacts">
-                <p>Email: <a href="mailto:info@travelco.com">info@travelco.com</a></p>
-                <p>Phone: +998 (90) 123-45-67</p>
-                <div class="footer__socials">
-                <a href="#"><i class="icon icon--facebook"></i></a>
-                <a href="#"><i class="icon icon--instagram"></i></a>
-                <a href="#"><i class="icon icon--telegram"></i></a>
-                </div>
-            </div>
-        </div>
-      
-        <div class="footer__bottom">
-            © TravelCo — All rights reserved
-        </div>
-    </footer>
+    <footer id="footer" class="footer" role="contentinfo"></footer>
 
 
-    <div id="auth-modal" class="modal" hidden aria-hidden="true">
-        <div class="modal__backdrop" id="auth-backdrop"></div>
-        <div class="modal__dialog" role="dialog" aria-modal="true">
-        <button class="modal__close" id="auth-close" aria-label="Закрыть">&times;</button>
-
-        <div class="auth-tabs">
-            <button class="auth-tabs__tab auth-tabs__tab--active" data-tab="login">Login</button>
-            <button class="auth-tabs__tab" data-tab="register">Register</button>
-        </div>
-
-        <div class="auth-panels">
-            <form id="login-form" class="auth-panel" data-panel="login">
-            <h3>Login</h3>
-            <label>Email
-                <input id="login-email" class="input" type="email" required />
-            </label>
-            <label>Password
-                <input id="login-password" class="input" type="password" required />
-            </label>
-            <div class="auth-actions">
-                <button type="submit" class="btn">Login</button>
-            </div>
-            </form>
-
-            <form id="register-form" class="auth-panel" data-panel="register">
-            <h3>Create account</h3>
-            <label>Name
-                <input id="reg-firstname" class="input" required />
-            </label>
-            <label>Surname
-                <input id="reg-lastname" class="input" required />
-            </label>
-            <label>Phone
-                <input id="reg-phone" class="input" type="tel" />
-            </label>
-            <label>Email
-                <input id="reg-email" class="input" type="email" required />
-            </label>
-            <label>Password
-                <input id="reg-pass" class="input" type="password" required />
-            </label>
-            <label>Confirm Password
-                <input id="reg-pass2" class="input" type="password" required />
-            </label>
-            <div class="auth-actions">
-                <button type="submit" class="btn">Register</button>
-            </div>
-            </form>
-        </div>
-        </div>
-    </div>
+    <div id="auth-container"></div>
 
 
     <script type="module" src="./js/main.js"></script>
-    <script type="module" src="./js/auth.js"></script>
 </body>
 </html>

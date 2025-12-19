@@ -1,6 +1,6 @@
 import { State } from './state.js';
 
-document.addEventListener('DOMContentLoaded', () => {
+export function initAuth() {
   const openBtn = document.getElementById('btn-open-auth');
   const modal = document.getElementById('auth-modal');
   const closeBtn = document.getElementById('auth-close');
@@ -123,4 +123,4 @@ document.addEventListener('DOMContentLoaded', () => {
     userInfo.style.display = 'flex';
     openBtn.style.display = 'none';
   }
-});
+}

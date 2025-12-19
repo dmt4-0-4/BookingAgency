@@ -14,6 +14,7 @@ body {
   font-family: $font-stack;
   color: #222;
   background: $bg;
+  scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -134,4 +135,8 @@ a {
     outline: none;
     border-color: $primary-color;
   }
+}
+
+h2{
+  text-align: center;
 }

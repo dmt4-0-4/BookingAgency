@@ -1,15 +1,15 @@
 [
     {"id":1,"title":"Mountain Adventure","type":"adventure","price":350,"start":"Tashkent","dest":"Chimgan","img":"./images/gallery13.jpg","popularity":95},
     {"id":2,"title":"City Culture","type":"culture","price":120,"start":"Tashkent","dest":"Samarkand","img":"./images/gallery1.jpg","popularity":80},
-    {"id":3,"title":"Beach Relax","type":"relax","price":220,"start":"Tashkent","dest":"Karakalpakstan","img":"/images/gallery2.jpg","popularity":60},
-    {"id":4,"title":"Desert Safari","type":"adventure","price":300,"start":"Bukhara","dest":"Kyzylkum Desert","img":"/images/gallery3.jpg","popularity":85},
-    {"id":5,"title":"Silk Road Journey","type":"culture","price":400,"start":"Tashkent","dest":"Khiva","img":"/images/gallery4.jpg","popularity":90},
-    {"id":6,"title":"Lake Retreat","type":"relax","price":180,"start":"Tashkent","dest":"Aydarkul Lake","img":"/images/gallery5.jpg","popularity":70},
-    {"id":7,"title":"Historical Wonders","type":"culture","price":250,"start":"Samarkand","dest":"Shahrisabz","img":"/images/gallery6.jpg","popularity":75},
-    {"id":8,"title":"Winter Ski","type":"adventure","price":320,"start":"Tashkent","dest":"Amirsoy","img":"/images/gallery7.jpg","popularity":88},
-    {"id":9,"title":"Spiritual Escape","type":"culture","price":150,"start":"Bukhara","dest":"Sufi Shrines","img":"/images/gallery8.jpg","popularity":65},
-    {"id":10,"title":"Countryside Picnic","type":"relax","price":100,"start":"Tashkent","dest":"Parkent","img":"/images/gallery9.jpg","popularity":55},
-    {"id":11,"title":"River Rafting","type":"adventure","price":280,"start":"Tashkent","dest":"Syrdarya","img":"/images/gallery10.jpg","popularity":77},
-    {"id":12,"title":"Architectural Gems","type":"culture","price":200,"start":"Tashkent","dest":"Termez","img":"/images/gallery11.jpg","popularity":68},
-    {"id":13,"title":"Wellness Spa","type":"relax","price":260,"start":"Tashkent","dest":"Namangan","img":"/images/gallery12.jpg","popularity":72}
+    {"id":3,"title":"Beach Relax","type":"relax","price":220,"start":"Tashkent","dest":"Karakalpakstan","img":"./images/gallery2.jpg","popularity":60},
+    {"id":4,"title":"Desert Safari","type":"adventure","price":300,"start":"Bukhara","dest":"Kyzylkum Desert","img":"./images/gallery3.jpg","popularity":85},
+    {"id":5,"title":"Silk Road Journey","type":"culture","price":400,"start":"Tashkent","dest":"Khiva","img":"./images/gallery4.jpg","popularity":90},
+    {"id":6,"title":"Lake Retreat","type":"relax","price":180,"start":"Tashkent","dest":"Aydarkul Lake","img":"./images/gallery5.jpg","popularity":70},
+    {"id":7,"title":"Historical Wonders","type":"culture","price":250,"start":"Samarkand","dest":"Shahrisabz","img":"./images/gallery6.jpg","popularity":75},
+    {"id":8,"title":"Winter Ski","type":"adventure","price":320,"start":"Tashkent","dest":"Amirsoy","img":"./images/gallery7.jpg","popularity":88},
+    {"id":9,"title":"Spiritual Escape","type":"culture","price":150,"start":"Bukhara","dest":"Sufi Shrines","img":"./images/gallery8.jpg","popularity":65},
+    {"id":10,"title":"Countryside Picnic","type":"relax","price":100,"start":"Tashkent","dest":"Parkent","img":"./images/gallery9.jpg","popularity":55},
+    {"id":11,"title":"River Rafting","type":"adventure","price":280,"start":"Tashkent","dest":"Syrdarya","img":"./images/gallery10.jpg","popularity":77},
+    {"id":12,"title":"Architectural Gems","type":"culture","price":200,"start":"Tashkent","dest":"Termez","img":"./images/gallery11.jpg","popularity":68},
+    {"id":13,"title":"Wellness Spa","type":"relax","price":260,"start":"Tashkent","dest":"Namangan","img":"./images/gallery12.jpg","popularity":72}
 ]

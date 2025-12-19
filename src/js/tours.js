@@ -13,8 +13,13 @@ export const Tours = {
     State.filteredTours = [...State.tours];
     State.currentPage = 1;
 
+    this.renderPopular();
+    this.renderDiscounts();
+
     this.bindControls();
     this.render();
+
+    this.scrollToHash();
   },
 
   bindControls() {
@@ -95,6 +100,47 @@ export const Tours = {
     this.render();
   },
 
+  renderCard(t) {
+    return `
+      <article class="card tour">
+        <div class="tour__media">
+          <img src="${t.img}" alt="${t.title}" />
+        </div>
+        <div class="tour__body">
+          <h4 class="tour__title">${t.title}</h4>
+          <p class="tour__meta">${t.start} -> ${t.dest}</p>
+          <p class="tour__price">$${t.price}</p>
+          <div class="tour__actions">
+            <button class="btn btn--outline" data-id="${t.id}">Book now</button>
+            <button class="btn btn--ghost" data-more="${t.id}">Read more</button>
+          </div>
+        </div>
+      </article>
+    `;
+  },
+
+  renderPopular() {
+    const container = document.getElementById('popular-tours');
+    if (!container) return;
+  
+    const popular = State.tours
+      .filter(t => t.popularity >= 75)
+      .slice(0, 6);
+  
+    container.innerHTML = popular.map(t => this.renderCard(t)).join('');
+  },
+
+  renderDiscounts() {
+    const container = document.getElementById('discount-tours');
+    if (!container) return;
+  
+    const discounts = State.tours
+      .filter(t => t.price <= 200)
+      .slice(0, 6);
+  
+    container.innerHTML = discounts.map(t => this.renderCard(t)).join('');
+  },
+
   bind() {
     document.querySelectorAll('[data-more]').forEach(btn => {
       btn.onclick = () => {
@@ -164,7 +210,7 @@ export const Tours = {
         e.preventDefault();
 
         if (!State.user) {
-          alert("Вы должны войти или зарегистрироваться, чтобы забронировать тур.");
+          alert("You must log in or register to book a tour.");
           return;
         }
 
@@ -175,6 +221,19 @@ export const Tours = {
         alert(`Tour "${State.tours.find(t=>t.id==tourId).title}" booked!\nName: ${name}\nEmail: ${email}`);
         form.reset();
       };
+    }
+  },
+
+  scrollToHash() {
+    const hash = window.location.hash;
+    if (!hash) return;
+  
+    const target = document.querySelector(hash);
+    if (target) {
+      target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
     }
   }
 };

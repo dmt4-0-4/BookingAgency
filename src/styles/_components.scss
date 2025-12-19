@@ -1,36 +1,6 @@
 @use 'variables' as *;
 @use 'functions' as *;
 
-.header {
-  padding-bottom: 18px;
-  color: $text-color;
-  background: linear-gradient(
-    180deg,
-    rgba(11, 116, 222, 0.12),
-    rgba(255, 255, 255, 0)
-  );
-
-  &__nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 18px 0;
-  }
-
-  .logo__title {
-    margin: 0;
-    font-size: 24px;
-    font-weight: 700;
-    letter-spacing: 1px;
-    color: $primary-color;
-    transition: color 0.3s ease;
-
-    &:hover {
-      color: darken($primary-color, 10%);
-    }
-  }
-}
-
 .menu {
   display: flex;
   align-items: center;
@@ -64,7 +34,7 @@
 
   .submenu {
     position: absolute;
-    top: 110%;
+    top: 100%;
     left: 0;
     display: none;
     min-width: 180px;
@@ -73,6 +43,8 @@
     border-radius: 8px;
     box-shadow: $shadow;
     animation: fadeIn 0.3s ease;
+    z-index: 2;
+    list-style: none;
 
     li {
       a {
